@@ -1,0 +1,10 @@
+node_modules
+# Keep environment variables out of version control
+.env
+dev.db
+
+/prisma/migrations
+generated/prisma
+.wwebjs_auth
+.wwebjs_cache
+dev.db
